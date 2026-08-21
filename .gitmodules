@@ -1,0 +1,9 @@
+[submodule "packages/CosmicRGB"]
+	path = packages/CosmicRGB
+	url = https://github.com/TangledDaunT/artemis-cosmicrgb.git
+[submodule "packages/cosmic-byte-driver"]
+	path = packages/cosmic-byte-driver
+	url = https://github.com/TangledDaunT/artemis-driver.git
+[submodule "packages/CosmicRGB_fresh"]
+	path = packages/CosmicRGB_fresh
+	url = https://github.com/TangledDaunT/artemis-cosmicrgb-fresh.git
